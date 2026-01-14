@@ -5,6 +5,8 @@ import heapq
 import random
 import time
 
+import utils.transport
+import utils.session
 def set_of(x,parent):
     if parent[x] == x: return x
     parent[x] = set_of(parent[x],parent)
